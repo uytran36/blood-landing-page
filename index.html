@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+
+    <title>Trung tâm Hiến Máu Nhân Đạo</title>
+    <meta
+      name="description"
+      content="Landing page cho trung tâm hiến máu nhân đạo. Đăng ký hiến máu nhanh chóng qua Google Form."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Bỏ qua để đến nội dung chính</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <div class="brand" aria-label="Thương hiệu">
+          <div class="brand__mark" aria-hidden="true">
+            <span class="drop"></span>
+          </div>
+          <div class="brand__text">
+            <div class="brand__name">Trung tâm Hiến Máu Nhân Đạo</div>
+            <div class="brand__tag">Cho đi là còn mãi</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Điều hướng">
+          <a href="#about">Giới thiệu</a>
+          <a href="#process">Quy trình</a>
+          <a href="#schedule">Lịch hiến</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="header__actions">
+          <button
+            class="btn btn--ghost"
+            id="copyHotline"
+            type="button"
+            aria-label="Sao chép hotline"
+          >
+            Hotline: <span class="mono" id="hotlineText">1900 0000</span>
+          </button>
+          <button class="btn btn--primary" id="openRegister" type="button">
+            Đăng ký hiến máu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="pill">
+              <span class="pill__dot" aria-hidden="true"></span>
+              27/12/2025 – Cập nhật chiến dịch mới
+            </p>
+
+            <h1>
+              Một giọt máu cho đi,
+              <span class="accent">một cuộc đời ở lại</span>
+            </h1>
+
+            <p class="lead">
+              Tham gia hiến máu nhân đạo để cứu người. Chỉ mất khoảng 30–45
+              phút, nhưng có thể mang lại hy vọng cho nhiều bệnh nhân.
+            </p>
+
+            <div class="cta">
+              <button
+                class="btn btn--primary btn--lg"
+                id="openRegister2"
+                type="button"
+              >
+                Mở Google Form đăng ký
+              </button>
+              <a class="btn btn--soft btn--lg" href="#schedule"
+                >Xem điểm hiến gần bạn</a
+              >
+            </div>
+
+            <div class="hero__stats" role="list" aria-label="Thống kê">
+              <div class="stat" role="listitem">
+                <div class="stat__value">1</div>
+                <div class="stat__label">
+                  Lần hiến có thể giúp <strong>3</strong> người
+                </div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="stat__value">350ml</div>
+                <div class="stat__label">Lượng máu hiến phổ biến</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="stat__value">30–45p</div>
+                <div class="stat__label">Thời gian trung bình</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__card" aria-label="Thẻ thông tin">
+            <div class="card">
+              <div class="card__top">
+                <div>
+                  <div class="card__title">Đăng ký hiến máu</div>
+                  <div class="card__subtitle">Nhanh – gọn – có nhắc lịch</div>
+                </div>
+                <div class="badge" aria-label="Miễn phí">Miễn phí</div>
+              </div>
+
+              <ul class="checklist">
+                <li>Chọn thời gian phù hợp</li>
+                <li>Chọn địa điểm hiến</li>
+                <li>Nhận hướng dẫn chuẩn bị</li>
+                <li>Nhắc lịch qua điện thoại/email</li>
+              </ul>
+
+              <div class="card__actions">
+                <button
+                  class="btn btn--primary"
+                  id="openRegister3"
+                  type="button"
+                >
+                  Đăng ký ngay
+                </button>
+                <button
+                  class="btn btn--ghost"
+                  id="openRequirements"
+                  type="button"
+                >
+                  Điều kiện hiến máu
+                </button>
+              </div>
+
+              <p class="hint" id="formHint">
+                Bạn có thể thay link Google Form ở file
+                <span class="mono">script.js</span>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__bg" aria-hidden="true"></div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Vì sao nên hiến máu?</h2>
+            <p>
+              Máu không thể sản xuất nhân tạo. Mỗi lần hiến máu góp phần cứu
+              sống bệnh nhân tai nạn, phẫu thuật, sản phụ băng huyết, người mắc
+              bệnh lý huyết học...
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="feature">
+              <h3>An toàn</h3>
+              <p>
+                Kim & vật tư vô trùng dùng một lần. Quy trình sàng lọc rõ ràng.
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Ý nghĩa</h3>
+              <p>Một nghĩa cử nhỏ tạo tác động lớn cho cộng đồng.</p>
+            </article>
+            <article class="feature">
+              <h3>Lợi ích sức khỏe</h3>
+              <p>Được kiểm tra cơ bản trước hiến và theo dõi sau hiến.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Quy trình hiến máu</h2>
+            <p>Đơn giản, rõ ràng và luôn có nhân viên y tế hỗ trợ.</p>
+          </div>
+
+          <ol class="steps">
+            <li>
+              <div class="step__num">01</div>
+              <div class="step__body">
+                <h3>Đăng ký</h3>
+                <p>
+                  Mở Google Form và điền thông tin liên hệ, thời gian mong muốn.
+                </p>
+              </div>
+            </li>
+            <li>
+              <div class="step__num">02</div>
+              <div class="step__body">
+                <h3>Sàng lọc</h3>
+                <p>Kiểm tra huyết áp, cân nặng, hemoglobin và tư vấn nhanh.</p>
+              </div>
+            </li>
+            <li>
+              <div class="step__num">03</div>
+              <div class="step__body">
+                <h3>Hiến máu</h3>
+                <p>Thực hiện hiến trong khoảng 8–12 phút, theo dõi an toàn.</p>
+              </div>
+            </li>
+            <li>
+              <div class="step__num">04</div>
+              <div class="step__body">
+                <h3>Nghỉ ngơi</h3>
+                <p>
+                  Ăn nhẹ, nghỉ 10–15 phút và nhận hướng dẫn chăm sóc sau hiến.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="schedule" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Điểm hiến máu (mẫu)</h2>
+            <p>
+              Đây là nội dung mẫu để bạn thay bằng lịch thật. Bạn có thể cập
+              nhật địa chỉ/giờ trực tiếp trong
+              <span class="mono">index.html</span>.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <div class="slot">
+              <div class="slot__head">
+                <h3>Điểm A – Quận 1</h3>
+                <span class="tag">Thứ 2–6</span>
+              </div>
+              <p>08:00–11:30, 13:30–16:30</p>
+              <p class="muted">Địa chỉ: 123 Nguyễn Huệ, Q.1</p>
+            </div>
+            <div class="slot">
+              <div class="slot__head">
+                <h3>Điểm B – Quận 7</h3>
+                <span class="tag">Cuối tuần</span>
+              </div>
+              <p>07:30–11:30</p>
+              <p class="muted">Địa chỉ: 456 Nguyễn Văn Linh, Q.7</p>
+            </div>
+          </div>
+
+          <div class="center">
+            <button class="btn btn--primary" id="openRegister4" type="button">
+              Đăng ký hiến máu ngay
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Hỏi nhanh – đáp gọn</h2>
+            <p>Một số thắc mắc phổ biến trước khi hiến máu.</p>
+          </div>
+
+          <div class="faq">
+            <details>
+              <summary>Ai có thể hiến máu?</summary>
+              <div class="faq__body">
+                Người từ 18–60 tuổi (tùy quy định), cân nặng từ 45kg trở lên,
+                sức khỏe tốt, không mắc bệnh truyền nhiễm qua đường máu.
+              </div>
+            </details>
+            <details>
+              <summary>Trước khi hiến máu cần chuẩn bị gì?</summary>
+              <div class="faq__body">
+                Ngủ đủ giấc, ăn nhẹ (không ăn quá dầu mỡ), uống đủ nước, không
+                rượu bia trước đó. Mang CCCD/CMND nếu cần.
+              </div>
+            </details>
+            <details>
+              <summary>Hiến máu có đau không?</summary>
+              <div class="faq__body">
+                Cảm giác châm kim nhẹ và nhanh. Nhân viên y tế sẽ hỗ trợ để bạn
+                thoải mái nhất.
+              </div>
+            </details>
+          </div>
+
+          <div class="center">
+            <button class="btn btn--primary" id="openRegister5" type="button">
+              Mở form đăng ký
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div>
+            <div class="footer__brand">Trung tâm Hiến Máu Nhân Đạo</div>
+            <div class="muted">
+              © <span id="year"></span> • Cùng lan tỏa yêu thương
+            </div>
+          </div>
+
+          <div class="footer__links">
+            <a href="#about">Giới thiệu</a>
+            <a href="#process">Quy trình</a>
+            <a href="#faq">FAQ</a>
+            <button class="linklike" id="openRegister6" type="button">
+              Đăng ký
+            </button>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <dialog class="modal" id="requirementsModal" aria-labelledby="reqTitle">
+      <div class="modal__inner">
+        <div class="modal__head">
+          <h2 id="reqTitle">Điều kiện hiến máu (tham khảo)</h2>
+          <button
+            class="iconbtn"
+            type="button"
+            id="closeModal"
+            aria-label="Đóng"
+          >
+            ×
+          </button>
+        </div>
+        <div class="modal__body">
+          <ul class="bullets">
+            <li>
+              Không đang sốt/cảm cúm, không dùng kháng sinh trong thời gian gần.
+            </li>
+            <li>Không uống rượu bia trong 24 giờ trước hiến.</li>
+            <li>Ngủ đủ giấc, ăn nhẹ, uống đủ nước.</li>
+            <li>
+              Nếu có bệnh nền/thuốc đang dùng, hãy trao đổi với nhân viên y tế.
+            </li>
+          </ul>
+          <p class="muted">
+            Lưu ý: Điều kiện cụ thể tùy theo quy định từng đơn vị/đợt hiến.
+          </p>
+        </div>
+        <div class="modal__actions">
+          <button class="btn btn--ghost" type="button" id="closeModal2">
+            Đóng
+          </button>
+          <button
+            class="btn btn--primary"
+            type="button"
+            id="openRegisterFromModal"
+          >
+            Đăng ký hiến máu
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
